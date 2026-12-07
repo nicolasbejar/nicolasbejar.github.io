@@ -59,12 +59,15 @@
 
   /* ---------- Reveal + counters ---------- */
   const countUp = (el) => {
-    const target = +el.dataset.count, suffix = el.dataset.suffix || '';
-    if (reduceMotion) { el.textContent = target + suffix; return; }
+    const target = +el.dataset.count, suffix = el.dataset.suffix || '', prefix = el.dataset.prefix || '';
+    const dec = (el.dataset.count.split('.')[1] || '').length;
+    const fmt = (v) => prefix + v.toLocaleString('en-US', { minimumFractionDigits: dec, maximumFractionDigits: dec }) + suffix;
+    if (reduceMotion) { el.textContent = fmt(target); return; }
     const start = performance.now(), dur = 1400;
     const step = (t) => {
       const p = Math.min((t - start) / dur, 1);
-      el.textContent = Math.round(target * (1 - Math.pow(1 - p, 3))) + suffix;
+      const v = target * (1 - Math.pow(1 - p, 3));
+      el.textContent = fmt(dec ? +v.toFixed(dec) : Math.round(v));
       if (p < 1) requestAnimationFrame(step);
     };
     requestAnimationFrame(step);

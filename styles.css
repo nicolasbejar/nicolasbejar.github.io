@@ -271,7 +271,13 @@ strong { color: var(--text); font-weight: 600; }
 .edu h3 { font-size: 1.15rem; margin-top: 6px; }
 .edu p { font-size: 15px; color: var(--text-2); margin-top: 4px; }
 .edu-years { font-family: var(--mono); font-size: 13px; color: var(--accent); }
-.certs { grid-column: span 2; }
+.edu-wide { grid-column: span 2; }
+.edu .tags { margin-top: 14px; }
+.cert-list.one { grid-template-columns: 1fr; }
+.edu h3.sub { font-size: 1rem; margin-top: 22px; }
+.mini-list { list-style: none; margin-top: 10px; }
+.mini-list li { font-size: 14px; color: var(--text-2); padding: 6px 0; border-top: 1px solid var(--border); }
+.mini-list em { font-style: normal; color: var(--text-3); margin-left: 6px; }
 .cert-list { list-style: none; display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin-top: 16px; }
 .cert-list li { padding: 14px 16px; border-radius: var(--radius-sm); border: 1px solid var(--border); display: flex; flex-direction: column; }
 .cert-list span { font-weight: 600; font-size: 15px; }
@@ -321,7 +327,7 @@ strong { color: var(--text); font-weight: 600; }
   .featured { padding: 24px; }
   .kpis { grid-template-columns: 1fr; }
   .edu-grid, .cert-list { grid-template-columns: 1fr; }
-  .certs { grid-column: auto; }
+  .edu-wide { grid-column: auto; }
   .project-grid, .skills-grid { grid-template-columns: 1fr; }
   .scroll-hint { display: none; }
 }
