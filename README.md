@@ -1,2 +1,12 @@
-This is my personal page it contains all of my education, hobbies, projects and personal interes. The page is divided into 4 categories: About, Hobbies, Projects, Thesis. The first one contains all of the personal academic information. The second one is related to my hobbies, sports that I like and also what I like to spend my free time. Finallt the last two sections are related to projects that I have done in the past.
-[Website](https://nicolasbejar.github.io)
+# nicolasbejar.github.io
+
+Personal portfolio of Nicolas Bejar Arambula, served at **https://nicolasbejar.github.io/**.
+
+Plain HTML, CSS and vanilla JavaScript; no build step. GitHub Pages publishes the `main` branch.
+
+- `index.html`: page content (projects, about, experience, skills, education, contact)
+- `styles.css`: design system, dark/light themes, responsive layout
+- `script.js`: theme toggle, animations, project filters, live "Latest on GitHub" feed
+
+Project sites such as https://nicolasbejar.github.io/replica/ are served from their own repositories,
+so don't add a folder here with the same name as one of those repositories.
