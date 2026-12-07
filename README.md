@@ -10,3 +10,5 @@ Plain HTML, CSS and vanilla JavaScript; no build step. GitHub Pages publishes th
 
 Project sites such as https://nicolasbejar.github.io/replica/ are served from their own repositories,
 so don't add a folder here with the same name as one of those repositories.
+
+`404.html` also redirects the old `/portafolio/` address (that repository was renamed) to the homepage.
